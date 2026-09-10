@@ -1,59 +1,173 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml">
-  <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <link rel="stylesheet" href="main.css" type="text/css"
-      media="screen">
-    <title>Salvador Pintos - Areas de Interés</title>
-  </head>
-  <body bgcolor="#FFFFFF" alink="#EE0000" link="#0000EE" vlink="#551A8B"
-    text="#000000">
-    <div id="tope">
-      <h1>Salvador Pintos - Áreas de
-        interés&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span
-          class="link">[<a href="index.html">PRINCIPAL</a>]</span></h1>
-    </div>
-    <div id="contents">
-      <p class="primerTituloSeccion">Análisis y Diseño óptimo de
-        Sistemas Complejos en Ingeniería </p>
-      <ul>
-        <li>
-          <h3><a
-href="http://www.ica.luz.ve/index.php?option=com_content&amp;task=view&amp;id=103&amp;Itemid=160">Machine
+<!DOCTYPE html>
+   <!-- DOCUMENTO BASE TOMADO DE GEMINI 
+   SE LE PUSO ALGUN CONTENIDO PERO PUEDE SER MODIFICADO PARA AGREGAR NUEVOS ELEMENTOS#A52A2A.
+   Colores para el titulo Verde bosque #228B22     Marron A52A2A     Magenta oscuro 8B008B gris Antracita #2F4F4F-->   
+   <!-- ESTE ARCHIVO CORRESPONDE A URUGUAY CALIDAD DE VIDA DONDE SE LE AGREGAN ESTILOS PARA APRENDER HTML5
+   TIENE UN BODY COMPUESTO DE UN RESUMEN INICIAL, UN AUTOR, UNA INTRDUCCION ,UN MAIN-NAVEGATION Y UNA CONCLUSION
+   VOY A HACER UNO PARA LA PAGINA PRINCIPAL DE MI PAGINA WEB QUE TAMBIEN INCLUYA RECUADROS COMO APARECEN EN LA PARTE CONCLUSION
+   -->
+<html lang="es">
+    <!-- INICIO: Cabecera de la web head que incluye estilos de todo lo que sigue -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="Keywords" content="surrogate-based analysis, machine learning, data science, kriging, geostatistics">
+    <title>Salvador Pintos - Áreas de Interés</title>
+  
+  <!-- estilo del cuerpo del documento    -->
+    <style> 
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            line-height: 1.7;
+            color: #333;
+        }
+   /* estilo del encabezado   */ 
+        header {
+            text-align: center;
+            padding: 20px 0;
+            border-bottom: 2px solid #eee;
+        }
+        /* colores de los encabezados  */
+        h1 {
+            color: #333;
+        }
+         h2 {
+            color: #D35E0E;
+        }
+        h3 {
+            color: #228822;
+        }
+    /* estilo para el texto y anclaje del cautor   */
+        .author {
+            font-style: italic;
+            color: #666;
+            margin-bottom: 20px;
+        }
+        .author a { /* Estilo para el enlace del autor */
+            color: #007bff; /* Color azul para el enlace */
+            text-decoration: none; /* Quita el subrayado predeterminado de los enlaces*/
+            font-weight: bold;
+        }
+        .author a:hover { /* Estilo al pasar el ratón por encima */
+            text-decoration: underline; /* Subraya al pasar el ratón */
+        }
+        /* estilo de la introduccion del documento   */
+        .introduction {
+            margin-bottom: 30px;
+            text-align: justify;
+            color: #228B22;;
+        }
+       /* estilo de la parte principal  main-navegation   */
+        .main-navigation {
+            background-color: #f4f4f4;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        .main-navigation h2 {
+            color: #D35E0E;
+            margin-top: 0;
+        }
+          .main-navigation h3 {
+            color: #2F4F4F;
+            margin-top: 0;
+        }
+        .main-navigation ul {
+            list-style: none;
+            padding: 0;
+        }
+        .main-navigation li {
+            margin-bottom: 10px;
+        }
+        .main-navigation a {
+            text-decoration: none;
+            color: #007bff;
+            font-weight: bold;
+            display: block;
+            padding: 8px 0;
+            transition: color 0.3s ease;/* CSS se utiliza para crear una transición suave en el cambio de color de un elemento.*/
+        }
+        .main-navigation a:hover {
+            color: #0056b3;
+            text-decoration: underline;
+        }
+        /* estilo  del final documento  */
+        .conclusion {
+            margin: 10px;
+            text-align: justify;
+            color: #333;
+            font-weight: bold;
+            background-color: lightblue; 
+            border: 2px solid black;
+            padding: 10px;;
+        }
+        .main-navigation a:hover {
+            color: #0056b3;
+            text-decoration: underline;
+        }
+        .return-link {
+            display: inline-block; /* Permite que el padding y margin funcionen bien */
+            margin-top: 30px;
+            padding: 12px 25px;
+            background-color: #C79684; /* Un color verde para el botón */
+            color: white;
+            text-decoration: none; /* Quita el subrayado del enlace */
+            border-radius: 5px; /* Bordes ligeramente redondeados */
+            font-weight: bold;
+            transition: background-color 0.3s ease, transform 0.2s ease; /* Transición suave al pasar el mouse */
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Sombra para dar profundidad */
+        }
+        .return-link:hover {
+            background-color: #218838; /* Color más oscuro al pasar el mouse */
+            transform: translateY(-2px); /* Pequeño efecto de elevación */
+        }
+    </style>
+</head>
+    <!-- FIN DE LA CABECERA Y LOS ESTILOS -->
+<body>
+<!-- AQUI LA PARTE VISIBLE DEL DOCUMENTO -->
+    <!-- INICIO: Cabecera de la pagina en si, lo que se ve en la web titulos y anclaje al autor-->
+    <header>
+        <h1>Áreas de Interés</h1>
+       
+       
+    </header>
 
-
-
-
-              Learning</a></h3>
-        </li>
-      </ul>
-      <ul>
-        <li>
-          <h3><a href="javascript:void(0)" data-href=";">Surrogate-based
-              analysis and optimization</a></h3>
-        </li>
-      </ul>
-      <ul>
-        <li>
-          <h3><a href="javascript:void(0)" data-href=";">
-              Global Optimization</a></h3>
-        </li>
-      </ul>
-      <p class="tituloSeccion">Geoestadística</p>
-      <ul>
-        <li>
-          <h3><a href="javascript:void(0)" data-href=";">Caracterización
-              de yacimientos</a></h3>
-        </li>
-        <li>
-          <h3><a href="javascript:void(0)" data-href=";">Kriging<br>
-            </a></h3>
-        </li>
-      </ul>
-      <p>
-        <meta http-equiv="content-type" content="text/html;
-          charset=UTF-8">
-      </p>
-    </div>
-  </body>
+    <!-- TEXTO DE RESUMEN-->   
+    
+   <!-- Aqui el cuerpo principal de la pagina con los anclajes-->    
+    <section class="main-navigation">
+     <h2>Análisis y Diseño óptimo de Sistemas Complejos en Ingeniería </h2>
+   
+    <strong>    
+        <ul style="list-style-type: square;">
+ 
+            <li> Surrogate-based analysis and optimization </li>
+             <li> Design and Analysis of Computer Experiments (DACE)</li>
+            <li> Machine Learning  </li>
+            <li> Data Science </li>
+            <li> Global optimization </li>
+        </ul>
+        </section>
+       <br>
+       <br>
+         <section class="main-navigation">
+         <h2>Geoestadística </h2>
+   
+        <ul style="list-style-type: square;">
+            <li> Caracterización de Yacimientos </li>
+            <li> Mathematical Geosciences</li>
+            <li> Kriging  </li>
+           
+        </ul>
+       
+        </strong>
+         <br>
+    </section>
+    
+ <a href="index.html" class="return-link">Volver a la página principal</a>
+ <footer>
+  <p> Última actualización: <b>julio/2025<b/></p>  
+ </footer>
+</body>
 </html>

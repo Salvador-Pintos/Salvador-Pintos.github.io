@@ -8,10 +8,27 @@
       media="screen">
     <title>Salvador Pintos - Publicaciones</title>
   </head>
+  <style>
+  .return-link {
+            display: inline-block; /* Permite que el padding y margin funcionen bien */
+            margin-top: 30px;
+            padding: 12px 25px;
+            background-color: #C79684; /* Un color verde para el botón */
+            color: white;
+            text-decoration: none; /* Quita el subrayado del enlace */
+            border-radius: 5px; /* Bordes ligeramente redondeados */
+            font-weight: bold;
+            transition: background-color 0.3s ease, transform 0.2s ease; /* Transición suave al pasar el mouse */
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Sombra para dar profundidad */
+        }
+        .return-link:hover {
+            background-color: #218838; /* Color más oscuro al pasar el mouse */
+            transform: translateY(-2px); /* Pequeño efecto de elevación */
+        }
+   </style>
   <body>
     <div id="tope">
-      <h1>Salvador Pintos - Publicaciones <span class="link">[<a
-            href="index.html">PRINCIPAL</a>]</span></h1>
+      <h1> Salvador Pintos - Publicaciones </h1>
     </div>
     <div id="navPanel">
       <p><strong>CONTENIDO</strong></p>
@@ -347,7 +364,8 @@
             href="./bibtex/1998m-Queipo.txt">BibTeX</a>]</span> <span
           class="link">[<a href="./pdf/1998m-Queipo.pdf">PDF</a>]</span>
       </p>
-      <h4>[<a href="index.html">VOLVER A PÁGINA PRINCIPAL</a>]</h4>
+      <a href="index.html" class="return-link">Volver a la página principal</a>
+     
     </div>
     <div id="foot">
       <p><br>

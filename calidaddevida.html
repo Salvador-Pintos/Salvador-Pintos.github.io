@@ -1,14 +1,18 @@
 <!DOCTYPE html>
    <!-- DOCUMENTO BASE TOMADO DE GEMINI 
    SE LE PUSO ALGUN CONTENIDO PERO PUEDE SER MODIFICADO PARA AGREGAR NUEVOS ELEMENTOS#A52A2A.
-   Colores para el titulo Verde bosque #228B22     Marron A52A2A     Magenta oscuro 8B008B ris Antracita #2F4F4F-->    
+   Colores para el titulo Verde bosque #228B22     Marron A52A2A     Magenta oscuro 8B008B gris Antracita #2F4F4F-->   
+   <!-- ESTE ARCHIVO CORRESPONDE A URUGUAY CALIDAD DE VIDA DONDE SE LE AGREGAN ESTILOS PARA APRENDER HTML5
+   TIENE UN BODY COMPUESTO DE UN RESUMEN INICIAL, UN AUTOR, UNA INTRDUCCION ,UN MAIN-NAVEGATION Y UNA CONCLUSION
+   VOY A HACER UNO PARA LA PAGINA PRINCIPAL DE MI PAGINA WEB QUE TAMBIEN INCLUYA RECUADROS COMO APARECEN EN LA PARTE CONCLUSION
+   -->
 <html lang="es">
     <!-- INICIO: Cabecera de la web head que incluye estilos de todo lo que sigue -->
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Uruguay calidad de vida</title>
-    
+  <!-- estilo del cuerpo del documento    -->
     <style> 
         body {
             font-family: Arial, sans-serif;
@@ -16,11 +20,13 @@
             line-height: 1.7;
             color: #333;
         }
+   /* estilo del encabezado   */ 
         header {
             text-align: center;
             padding: 20px 0;
             border-bottom: 2px solid #eee;
         }
+        /* colores de los encabezados  */
         h1 {
             color: #228B22;
         }
@@ -30,7 +36,7 @@
         h3 {
             color: #228822;
         }
-        
+    /* estilo para el texto y anclaje del cautor   */
         .author {
             font-style: italic;
             color: #666;
@@ -38,18 +44,19 @@
         }
         .author a { /* Estilo para el enlace del autor */
             color: #007bff; /* Color azul para el enlace */
-            text-decoration: none; /* Quita el subrayado predeterminado */
+            text-decoration: none; /* Quita el subrayado predeterminado de los enlaces*/
             font-weight: bold;
         }
         .author a:hover { /* Estilo al pasar el ratón por encima */
             text-decoration: underline; /* Subraya al pasar el ratón */
         }
+        /* estilo de la introduccion del documento   */
         .introduction {
             margin-bottom: 30px;
             text-align: justify;
             color: #228B22;;
         }
-       
+       /* estilo de la parte principal  main-navegation   */
         .main-navigation {
             background-color: #f4f4f4;
             padding: 20px;
@@ -76,7 +83,21 @@
             font-weight: bold;
             display: block;
             padding: 8px 0;
-            transition: color 0.3s ease;
+            transition: color 0.3s ease;/* CSS se utiliza para crear una transición suave en el cambio de color de un elemento.*/
+        }
+        .main-navigation a:hover {
+            color: #0056b3;
+            text-decoration: underline;
+        }
+        /* estilo  del final documento  */
+        .conclusion {
+            margin: 10px;
+            text-align: justify;
+            color: #333;
+            font-weight: bold;
+            background-color: lightblue; 
+            border: 2px solid black;
+            padding: 10px;;
         }
         .main-navigation a:hover {
             color: #0056b3;
@@ -102,12 +123,14 @@
 </head>
     <!-- FIN DE LA CABECERA Y LOS ESTILOS -->
 <body>
-    <!-- INICIO: Cabecera de la pagina en si, lo que se ve en la web -->
+<!-- AQUI LA PARTE VISIBLE DEL DOCUMENTO -->
+    <!-- INICIO: Cabecera de la pagina en si, lo que se ve en la web titulos y anclaje al autor-->
     <header>
         <h1>URUGUAY Y SU ENTORNO EN EL SIGLO XXI:</h1>
         <h1>Gráficos de indicadores de calidad de vida</h1>
         <p class="author"> <a href="https://salvador-pintos.github.io" target="_blank">[Salvador Pintos]</a></p>
     </header>
+
     <!-- TEXTO DE RESUMEN-->   
      <section class="introduction">
         <h2>RESUMEN</h2>
@@ -120,13 +143,13 @@
            </section>
          
          <strong> Nota</strong>
-          <h4>Los gráficos han sido creados para verse en orientación landscape  (PC, laptop, televisor) y pueden distorsionarse en un celular.</h4> 
+          <p>Los gráficos han sido creados para verse en orientación landscape  (PC, laptop, televisor) y pueden distorsionarse en un celular.</p> 
        
         
   
-   <!-- Aqui el cuerpo Calidad de Vida de la pagina con los anclajes-->    
+   <!-- Aqui el cuerpo principal de la pagina con los anclajes-->    
     <section class="main-navigation">
-     <h4>A través de los enlaces de las categorías (en azul),  se accede a los gráficos específicos que se modificarán en la medida que OWID actualice la data.</h4>
+     <h4>A través de los enlaces (en azul) de las categorías se accede a los gráficos específicos que se modificarán en la medida que OWID actualice la data.</h4>
         <h2>CATEGORIAS</h2>
         <h3> POBACIÓN Y SALUD</h3>
         <ul>
@@ -176,17 +199,16 @@
          <br>
     </section>
        <!-- TEXTO final que podria tener u  anclaje a unas conclusiones-->    
-     <section class="introduction">
-        <h3>BREVE COMENTARIO FINAL</h3>
+     <section class="conclusion">
+        <h3><span style="color: #333;">BREVE COMENTARIO FINAL</span></h3>
        <h4>Aunque los gráficos sean por si mismos  suficientemente elocuentes:
 Uruguay en estas dos décadas presenta avances significativos en calidad de vida en casi la
 totalidad de las variables aquí estudiadas y sus resultados son, junto a Chile, los mejores entre
 los países considerados. La elevada tasa de suicidios es un semáforo en rojo en ese panorama.</h4>
-
  </section>
+ <a href="index.html" class="return-link">Volver a la página principal</a>
+ <footer>
   <p> Última actualización: <b>julio/2025<b/></p>  
-
+ </footer>
 </body>
-
-        <a href="index.html" class="return-link">Volver a la página principal</a>
 </html>
