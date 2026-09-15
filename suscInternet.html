@@ -3,84 +3,44 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Suscritos a Internet</title>
-    <style>
-        /* Estilos CSS para centrar la figura */
-        body {
-            font-family: Arial, sans-serif;
-            margin: 20px;
-            text-align: center; /* Centra el texto del body */
-        }
-        h1 {
-            color: #228B22;
-        }
-        .contenedor-texto {
-            margin-bottom: 30px; /* Espacio entre el texto y la figura */
-        }
-
-        .figura-centrada {
-            display: block; /* Asegura que la figura se comporte como un bloque */
-            margin: 0 auto; /* Centra horizontalmente el bloque */
-            max-width: 60%; /* Define un ancho máximo para la figura */
-            height: auto; /* Mantiene la proporción de la imagen */
-            border: 1px solid #ccc; /* Un borde sutil para destacar la figura */
-            padding: 5px;
-            box-shadow: 2px 2px 5px rgba(0,0,0,0.2); /* Sombra para darle profundidad */
-        }
-
-        figcaption {
-            margin-top: 10px; /* Espacio entre la imagen y el título de la figura */
-            font-style: italic;
-            color: #555;
-        }
-        .return-link {
-            display: inline-block; /* Permite que el padding y margin funcionen bien */
-            margin-top: 30px;
-            padding: 12px 25px;
-            background-color: #C79684; /* Un color verde para el botón */
-            color: white;
-            text-decoration: none; /* Quita el subrayado del enlace */
-            border-radius: 5px; /* Bordes ligeramente redondeados */
-            font-weight: bold;
-            transition: background-color 0.3s ease, transform 0.2s ease; /* Transición suave al pasar el mouse */
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Sombra para dar profundidad */
-        }
-        .return-link:hover {
-            background-color: #218838; /* Color más oscuro al pasar el mouse */
-            transform: translateY(-2px); /* Pequeño efecto de elevación */
-        }
-    </style>
+    <title>Suscripciones a internet · Calidad de Vida</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="temas.css">
 </head>
-<body>
+<body class="cat-tecnologia">
+<div class="container">
 
-    <div class="contenedor-texto">
-        <h1> Suscritos de Internet </h1>
-        
-    <!--Este es un párrafo de texto de ejemplo que precede a la figura. 
-    Aquí podríamos describir el contenido de la imagen que se mostrará a continuación-->
-    <h3> Se consideran aquí las suscripciones de banda ancha fija  de acceso de alta velocidad a la Internet pública (conexión TCP/IP), con velocidades de descarga iguales o superiores a 256 kbit/s.</h3> 
-    
-    
+    <a class="backlink" href="calidaddevida.html">‹ Calidad de vida</a>
 
-       </div>
-    
+    <header class="tema-header">
+        <p class="cat-label">Tecnologías de información</p>
+        <h1>Suscripciones a internet fijo</h1>
+    </header>
 
-    <figure class="figura-centrada">
-        <img src="PNG/suscritosHT.png" alt="Imagen de ejemplo ">
-        <figcaption>o-o-o</figcaption>
+    <div class="lead">
+        <p>Se consideran aquí las suscripciones de banda ancha fija de acceso de alta velocidad a la internet pública (conexión TCP/IP), con velocidades de descarga iguales o superiores a 256 kbit/s.</p>
+    </div>
+
+    <div class="stat-callout">
+        <p>En 2023 las suscripciones a internet fijo en Uruguay duplican a las de Colombia y superan en 50% a las de Chile.</p>
+    </div>
+
+    <figure class="figure-frame">
+        <img src="PNG/suscritosHT.png" alt="Suscripciones a internet fijo cada 100 habitantes, por país y año">
+        <figcaption>Suscripciones a banda ancha fija cada 100 habitantes, por año y país.</figcaption>
     </figure>
- <!--Este es un párrafo de texto que sigue a la figura. Poner aquí comentarios   -->
-   <br>
-   <h4>. Aquí se ve que la curva de los suscritos a un servicio fijo en Uruguay se despega a partir del año 2011 (zona sombreada en verde) del comportamiento de los restantes países, contrastando con el comportamiento de los usuarios de internet. Es posible que se deba al extenso tendido de fibra óptica realizado en Uruguay. Para el año 2023 los suscriptos en Uruguay son porcentualmente el doble que los de Colombia y un 50% superior a los de Chile.</h4>
-    
-   <br>
-    
- <!--Este es un párrafo de texto con la referencia a la fuente  -->
+    <p class="rotate-hint">Girá el celular a modo horizontal, o tocá el gráfico para ampliarlo.</p>
 
+    <div class="analysis">
+        <p>La curva de suscriptos a un servicio fijo en Uruguay se despega a partir de 2011 (zona sombreada en verde) respecto del comportamiento de los demás países, en contraste con lo observado en usuarios de internet. Es posible que esto se deba al extenso tendido de fibra óptica realizado en Uruguay. Para 2023, los suscriptos en Uruguay son, porcentualmente, el doble que los de Colombia y un 50% superiores a los de Chile.</p>
+    </div>
 
-</body>
-<div class="footer"> <I> Fuente: International Telecommunication Union (ITU), via World Bank (2025) – with minor processing by Our World in Data <I/> 
+    <p class="source">Fuente: International Telecommunication Union (ITU), vía World Bank (2025) — con procesamiento menor de Our World in Data.</p>
+
+    <a href="calidaddevida.html" class="backlink backlink-bottom">‹ Volver a la página Calidad de Vida</a>
 </div>
-
-        <a href="calidaddevida.html" class="return-link">Volver a la página Calidad de Vida</a>
+    <script src="temas.js"></script>
+</body>
 </html>

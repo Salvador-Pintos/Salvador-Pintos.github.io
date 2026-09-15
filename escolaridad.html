@@ -3,85 +3,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Escolaridad</title>
-    <style>
-        /* Estilos CSS para centrar la figura */
-        body {
-            font-family: Arial, sans-serif;
-            margin: 20px;
-            text-align: center; /* Centra el texto del body */
-        }
-        h1 {
-            color: #228B22;
-        }
-        .contenedor-texto {
-            margin-bottom: 30px; /* Espacio entre el texto y la figura */
-        }
-
-        .figura-centrada {
-            display: block; /* Asegura que la figura se comporte como un bloque */
-            margin: 0 auto; /* Centra horizontalmente el bloque */
-            max-width: 60%; /* Define un ancho máximo para la figura */
-            height: auto; /* Mantiene la proporción de la imagen */
-            border: 1px solid #ccc; /* Un borde sutil para destacar la figura */
-            padding: 5px;
-            box-shadow: 2px 2px 5px rgba(0,0,0,0.2); /* Sombra para darle profundidad */
-        }
-
-        figcaption {
-            margin-top: 10px; /* Espacio entre la imagen y el título de la figura */
-            font-style: italic;
-            color: #555;
-        }
-        .return-link {
-            display: inline-block; /* Permite que el padding y margin funcionen bien */
-            margin-top: 30px;
-            padding: 12px 25px;
-            background-color: #C79684; /* Un color verde para el botón */
-            color: white;
-            text-decoration: none; /* Quita el subrayado del enlace */
-            border-radius: 5px; /* Bordes ligeramente redondeados */
-            font-weight: bold;
-            transition: background-color 0.3s ease, transform 0.2s ease; /* Transición suave al pasar el mouse */
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Sombra para dar profundidad */
-        }
-        .return-link:hover {
-            background-color: #218838; /* Color más oscuro al pasar el mouse */
-            transform: translateY(-2px); /* Pequeño efecto de elevación */
-        }
-    </style>
+    <title>Escolaridad · Calidad de Vida</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="temas.css">
 </head>
-<body>
+<body class="cat-educacion">
+<div class="container">
 
-    <div class="contenedor-texto">
-        <h1> Escolaridad</h1>
-        
-    <!--Este es un párrafo de texto de ejemplo que precede a la figura. 
-    Aquí podríamos describir el contenido de la imagen que se mostrará a continuación-->
-    <h3> Aquí se considera el promedio de años de educación formal de la población adulta (25 años o más). Es una medida de nivel medio de educación y no una medida de la calidad de la educación que se verá con las pruebas PISA </h3> 
-    <h4>En la figura siguienta se representa para cada año y país el promedio de años de educación formal.</h4> 
-    
-    
+    <a class="backlink" href="calidaddevida.html">‹ Calidad de vida</a>
 
-       </div>
-    
+    <header class="tema-header">
+        <p class="cat-label">Educación</p>
+        <h1>Escolaridad</h1>
+    </header>
 
-    <figure class="figura-centrada">
-        <img src="PNG/escolaridadHT.png" alt="Imagen de ejemplo ">
-        <figcaption>o-o-o</figcaption>
+    <div class="lead">
+        <p>Aquí se considera el promedio de años de educación formal de la población adulta (25 años o más). Es una medida del nivel medio de educación, y no de su calidad —eso se aborda en las pruebas PISA.</p>
+        <p>En la figura siguiente se representa, para cada año y país, el promedio de años de educación formal.</p>
+    </div>
+
+    <div class="stat-callout">
+        <p>Mientras Uruguay permanecía estancado, Finlandia pasó de 9,3 a 12,4 años de escolaridad, y Singapur de 8,9 a 11,5.</p>
+    </div>
+
+    <figure class="figure-frame">
+        <img src="PNG/escolaridadHT.png" alt="Promedio de años de educación formal, por país y año">
+        <figcaption>Promedio de años de educación formal en la población adulta (25+), por año y país.</figcaption>
     </figure>
- <!--Este es un párrafo de texto que sigue a la figura. Poner aquí comentarios   -->
-   <br>
-   <h4> Todos los países aquí considerados aumentan moderadamente sus años de educación. Brasil y Colombia con el mayor avance en torno a dos años de escolaridad. Lamentablemente es en esta variable  donde Uruguay  estuvo estancado y sólo en estos últimos años se acerca a Chile y Argentina. No  puede argüirse que es difícil progresar si se parte de un buen nivel, hay países con mejor nivel que Uruguay que en un lapso similar crecieron aproximadamente tres años (Finlandia pasa de 9.3 a 12.4, y Singapur de 8.9 a 11.5</h4> 
-    
-   <br>
-    
- <!--Este es un párrafo de texto con la referencia a la fuente  -->
+    <p class="rotate-hint">Girá el celular a modo horizontal, o tocá el gráfico para ampliarlo.</p>
 
+    <div class="analysis">
+        <p>Todos los países aquí considerados aumentan moderadamente sus años de educación. Brasil y Colombia muestran el mayor avance, en torno a dos años de escolaridad. Lamentablemente, es en esta variable donde Uruguay estuvo estancado, y solo en los últimos años se acerca a Chile y Argentina. No puede argumentarse que sea difícil progresar por partir de un buen nivel: hay países con mejor nivel que Uruguay que en un lapso similar crecieron aproximadamente tres años —Finlandia pasó de 9,3 a 12,4, y Singapur de 8,9 a 11,5.</p>
+    </div>
 
-</body>
-<div class="footer"> <I> Fuente: UNDP, Human Development Report (2025) – with minor processing by Our World in Data<I/> 
+    <p class="source">Fuente: UNDP, Human Development Report (2025) — con procesamiento menor de Our World in Data.</p>
+
+    <a href="calidaddevida.html" class="backlink backlink-bottom">‹ Volver a la página Calidad de Vida</a>
 </div>
-
-        <a href="calidaddevida.html" class="return-link">Volver a la página Calidad de Vida</a>
+    <script src="temas.js"></script>
+</body>
 </html>

@@ -1,99 +1,295 @@
-body {
-    font-family: Verdana,Arial; 
-    font-size: 12pt;
-    color:black; 
-    width:800px;
-	margin: 0 auto;
-}
-img {
-    border:0;
-}
-li {
-    padding-top: 0.5em;
-}
-#foto {
-    float:right;
-    display:block;
-    margin:5px
-}
-#tope {
-    border-bottom:1px solid gray;
-    clear:both;
-}
-#navPanel {
-    float:left; 
-    clear:left;
-    width:200px;
-}
-#contents {
-    float:right;
-    width: 560px;
-}
-#foot {
-	border-top:1px solid gray;
-    font-size: 8pt;
-    clear:both;
+/* =========================================================
+   main.css
+   Página principal — Salvador Pintos
+   Misma identidad visual que temas.css (sección Calidad de Vida)
+   ========================================================= */
+
+:root {
+  --bg:        #F6F7F5;
+  --paper:     #FFFFFF;
+  --text:      #1E2430;
+  --muted:     #5B6570;
+  --line:      #E1E4E0;
+  --brand:     #123C3C;
+  --gold:      #C08A2E;
+  --maxw:      640px;
 }
 
-#cont {
-	float: left;
-	text-align:left;
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "IBM Plex Sans", -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 19px;
+  line-height: 1.6;
 }
-#val{
-	text-align:right;
+
+a { color: var(--brand); }
+
+/* ---------------------------------------------------------
+   Hero / cabecera
+   --------------------------------------------------------- */
+.hero {
+  background: var(--brand);
+  color: #EFF3F1;
+  text-align: center;
+  padding: 48px 24px 40px;
 }
-.smallTxt {
-    font-size: 0.6em;
+
+#foto {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid rgba(239, 243, 241, .35);
+  margin-bottom: 20px;
 }
-.link {
-    font-size: 12px;
-    text-decoration: underline;
+
+.hero h1 {
+  font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+  font-weight: 700;
+  font-size: 1.7rem;
+  color: #fff;
+  margin: 0 0 .5em;
 }
-.primerTituloSeccion  {
-    font-size: 24px;
-    color: black;
-    font-weight: bold;
-    font-variant: small-caps;
-    border-bottom: 1px solid gray;
-    margin-top: 0em !important;
+
+.hero-line {
+  margin: 0 0 .2em;
+  color: #D7E5E1;
+  font-size: .98rem;
 }
-.tituloSeccion {
-    font-size: 24px;
-    color: black;
-    font-weight: bold;
-    font-variant: small-caps;
-    border-bottom: 1px solid gray;
-    margin-top: 2em;
+
+.hero-country {
+  margin: .5em 0 1.2em;
+  font-size: .8rem;
+  letter-spacing: .08em;
+  color: #9FC3BA;
 }
-.subtituloSeccion {
-    color: gray;
-    font-weight: bold;
-    font-variant: small-caps;
-    border-bottom: 1px solid gray;
-    margin-left: 20px;
-    padding-top: 1em;
+
+.scholar-link {
+  display: inline-block;
+  padding: 10px 20px;
+  border: 1px solid rgba(239, 243, 241, .45);
+  border-radius: 999px;
+  color: #EFF3F1;
+  text-decoration: none;
+  font-size: .9rem;
+  font-weight: 500;
+  transition: background-color .2s ease, border-color .2s ease;
 }
-.elementoSeccion {
-    margin-left: 20px;
-    text-align: justify;
+.scholar-link:hover {
+  background: rgba(239, 243, 241, .12);
+  border-color: #EFF3F1;
 }
-.resaltado {
-    font-size: 0.8em;
-    color: darkblue;
-    font-style: italic;
+
+/* ---------------------------------------------------------
+   Navegación principal
+   --------------------------------------------------------- */
+.container {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 36px 24px 56px;
 }
-A:link {
-    color: #000000; 
-    text-decoration: none; 
-    font-weight: normal
+
+.main-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  border: 1px solid var(--line);
 }
-A:visited {
-    color: #000000; 
-    text-decoration: none; 
-    font-weight: normal
+
+.main-nav li {
+  border-bottom: 1px solid var(--line);
 }
-A:active, A:hover {
-    color: #0000FF; 
-    text-decoration: underline; 
-    font-weight: normal
+.main-nav li:last-child { border-bottom: none; }
+
+.main-nav a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 18px 20px;
+  text-decoration: none;
+  color: var(--text);
+  transition: background-color .15s ease;
+}
+.main-nav a:hover {
+  background: var(--bg);
+}
+
+.nav-title {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-weight: 600;
+  font-size: 1.08rem;
+}
+
+.main-nav li.featured .nav-title {
+  color: var(--brand);
+}
+
+.tag-new {
+  flex-shrink: 0;
+  font-size: .72rem;
+  font-weight: 600;
+  color: #fff;
+  background: var(--gold);
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+/* ---------------------------------------------------------
+   Enlace de vuelta (páginas de contenido)
+   --------------------------------------------------------- */
+.backlink {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: .9rem;
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 500;
+}
+.backlink:hover { color: var(--gold); text-decoration: underline; }
+
+.backlink-bottom {
+  margin-top: 40px;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+  width: 100%;
+}
+
+/* ---------------------------------------------------------
+   Cabecera de página de contenido
+   --------------------------------------------------------- */
+.page-header { margin: 18px 0 8px; }
+.page-header h1 {
+  font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+  font-size: 1.8rem;
+  color: var(--text);
+  padding-bottom: .4em;
+  border-bottom: 3px solid var(--brand);
+  display: inline-block;
+  margin: 0;
+}
+
+/* ---------------------------------------------------------
+   Cuerpo de contenido
+   --------------------------------------------------------- */
+.content { margin-top: 24px; }
+
+.content h2 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 1.3rem;
+  color: var(--gold);
+  margin: 1.6em 0 .5em;
+}
+.content h2:first-child { margin-top: 0; }
+
+.content h3 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 1.05rem;
+  color: var(--brand);
+  margin: 1em 0 .4em;
+}
+
+.content p {
+  margin: 0 0 1.1em;
+  text-align: justify;
+  hyphens: auto;
+}
+
+.content ul {
+  list-style: square;
+  padding-left: 1.3em;
+  margin: 0 0 1.2em;
+}
+.content ul::marker,
+.content li::marker { color: var(--brand); }
+.content li { margin-bottom: .5em; }
+
+/* lista de notas / reportes con título + descripción */
+.doc-list { list-style: none; margin: 0 0 1.4em; padding: 0; }
+.doc-list li {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--line);
+}
+.doc-list li:last-child { border-bottom: none; }
+.doc-list .doc-title {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-weight: 600;
+  font-size: 1.08rem;
+  color: var(--brand);
+  text-decoration: none;
+}
+.doc-list .doc-title:hover { color: var(--gold); text-decoration: underline; }
+.doc-list .doc-desc {
+  margin: .5em 0 0;
+  color: var(--muted);
+  font-size: .96rem;
+  text-align: justify;
+  hyphens: auto;
+}
+
+/* recuadro de nota / resumen destacado */
+.note-box {
+  margin: 16px 0 20px;
+  padding: 16px 20px;
+  background: var(--paper);
+  border-left: 4px solid var(--brand);
+  font-size: .96rem;
+  color: var(--text);
+}
+.note-box p { text-align: justify; margin: 0; }
+
+/* figuras dentro del contenido */
+.content-figure {
+  margin: 20px 0;
+  text-align: center;
+}
+.content-figure img {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  padding: 6px;
+  background: var(--paper);
+}
+.content-figure figcaption {
+  margin-top: 8px;
+  font-size: .85rem;
+  font-style: italic;
+  color: var(--muted);
+}
+
+.float-figure {
+  float: right;
+  margin: 0 0 16px 24px;
+  max-width: 200px;
+  text-align: center;
+}
+.float-figure img {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  padding: 4px;
+  background: var(--paper);
+}
+
+.page-footer {
+  margin-top: 28px;
+  font-size: .82rem;
+  color: var(--muted);
+}
+
+/* ---------------------------------------------------------
+   Responsive
+   --------------------------------------------------------- */
+@media (max-width: 480px) {
+  body { font-size: 17.5px; }
+  .hero { padding: 38px 18px 30px; }
+  #foto { width: 112px; height: 112px; }
+  .hero h1 { font-size: 1.4rem; }
+  .main-nav a { padding: 16px 16px; }
+  .page-header h1 { font-size: 1.5rem; }
+  .float-figure { float: none; margin: 0 auto 16px; display: block; }
 }

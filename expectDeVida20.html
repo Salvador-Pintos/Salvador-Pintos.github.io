@@ -3,83 +3,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Expectativa de vida</title>
-    <style>
-        /* Estilos CSS para centrar la figura */
-        body {
-            font-family: Arial, sans-serif;
-            margin: 20px;
-            text-align: center; /* Centra el texto del body */
-        }
-        h1 {
-            color: #228B22;
-        }
-        .contenedor-texto {
-            margin-bottom: 30px; /* Espacio entre el texto y la figura */
-        }
-
-        .figura-centrada {
-            display: block; /* Asegura que la figura se comporte como un bloque */
-            margin: 0 auto; /* Centra horizontalmente el bloque */
-            max-width: 60%; /* Define un ancho máximo para la figura */
-            height: auto; /* Mantiene la proporción de la imagen */
-            border: 1px solid #ccc; /* Un borde sutil para destacar la figura */
-            padding: 5px;
-            box-shadow: 2px 2px 5px rgba(0,0,0,0.2); /* Sombra para darle profundidad */
-        }
-
-        figcaption {
-            margin-top: 10px; /* Espacio entre la imagen y el título de la figura */
-            font-style: italic;
-            color: #555;
-        }
-        .return-link {
-            display: inline-block; /* Permite que el padding y margin funcionen bien */
-            margin-top: 30px;
-            padding: 12px 25px;
-            background-color: #C79684; /* Un color verde para el botón */
-            color: white;
-            text-decoration: none; /* Quita el subrayado del enlace */
-            border-radius: 5px; /* Bordes ligeramente redondeados */
-            font-weight: bold;
-            transition: background-color 0.3s ease, transform 0.2s ease; /* Transición suave al pasar el mouse */
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Sombra para dar profundidad */
-        }
-        .return-link:hover {
-            background-color: #218838; /* Color más oscuro al pasar el mouse */
-            transform: translateY(-2px); /* Pequeño efecto de elevación */
-        }
-    </style>
+    <title>Expectativa de vida · Calidad de Vida</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="temas.css">
 </head>
-<body>
+<body class="cat-salud">
+<div class="container">
 
-    <div class="contenedor-texto">
-        <h1>Expectativa de Vida al nacer</h1>
-        
-    <!--Este es un párrafo de texto de ejemplo que precede a la figura. 
-    Aquí podríamos describir el contenido de la imagen que se mostrará a continuación-->
-        <h4>La imagen  presenta la Expectativa de Vida al nacer de los paises considerados; se incluye además Europa como referencia.</h4>
-       </div>
-    
+    <a class="backlink" href="calidaddevida.html">‹ Calidad de vida</a>
 
-    <figure class="figura-centrada">
-        <img src="PNG/expectedlifeHT.png" alt="Imagen de ejemplo ">
-        <figcaption>o-o-o</figcaption>
+    <header class="tema-header">
+        <p class="cat-label">Población y salud</p>
+        <h1>Expectativa de vida al nacer</h1>
+    </header>
+
+    <div class="lead">
+        <p>La figura presenta la expectativa de vida al nacer de los países considerados; se incluye además Europa como referencia.</p>
+    </div>
+
+    <div class="stat-callout">
+        <p>Uruguay es superado solo por Chile entre los países comparados, y su expectativa de vida ya se equipara a la media europea.</p>
+    </div>
+
+    <figure class="figure-frame">
+        <img src="PNG/expectedlifeHT.png" alt="Expectativa de vida al nacer por país, 2000-2023">
+        <figcaption>Expectativa de vida al nacer, 2000–2023 (incluye media europea de referencia).</figcaption>
     </figure>
- <!--Este es un párrafo de texto que sigue a la figura. Poner aquí comentarios   -->
-   <br>
- 
-<p>En este siglo los modelos de expectativa de vida presentan un crecimiento sostenido aunque sorprende un retroceso significativo debido al COVID </p>
-    
-    <p>Ya en el 2023 los países retoman su tendencia. Uruguay sólo es superado por Chile y se compara con la media de los países europeos. </p>
-   <br>
-    
- <!--Este es un párrafo de texto con la referencia a la fuente  -->
+    <p class="rotate-hint">Girá el celular a modo horizontal, o tocá el gráfico para ampliarlo.</p>
 
+    <div class="analysis">
+        <p>En este siglo los modelos de expectativa de vida muestran un crecimiento sostenido, aunque sorprende un retroceso significativo debido al COVID.</p>
+        <p>Ya en 2023 los países retoman su tendencia. Uruguay solo es superado por Chile y se compara con la media de los países europeos.</p>
+    </div>
 
-</body>
-<div class="footer"> <I> Fuente: UN WPP (2024); HMD (2024); Zijdeman et al. (2015); Riley (2005)  with minor processing by Our World in Data <I/> 
+    <p class="source">Fuente: UN WPP (2024); HMD (2024); Zijdeman et al. (2015); Riley (2005) — con procesamiento menor de Our World in Data.</p>
+
+    <a href="calidaddevida.html" class="backlink backlink-bottom">‹ Volver a la página Calidad de Vida</a>
 </div>
-
-        <a href="calidaddevida.html" class="return-link">Volver a la página Calidad de Vida</a>
+    <script src="temas.js"></script>
+</body>
 </html>

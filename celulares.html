@@ -3,87 +3,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>celulares</title>
-    <style>
-        /* Estilos CSS para centrar la figura */
-        body {
-            font-family: Arial, sans-serif;
-            margin: 20px;
-            text-align: center; /* Centra el texto del body */
-        }
-        h1 {
-            color: #228B22;
-        }
-        .contenedor-texto {
-            margin-bottom: 30px; /* Espacio entre el texto y la figura */
-        }
-
-        .figura-centrada {
-            display: block; /* Asegura que la figura se comporte como un bloque */
-            margin: 0 auto; /* Centra horizontalmente el bloque */
-            max-width: 60%; /* Define un ancho máximo para la figura */
-            height: auto; /* Mantiene la proporción de la imagen */
-            border: 1px solid #ccc; /* Un borde sutil para destacar la figura */
-            padding: 5px;
-            box-shadow: 2px 2px 5px rgba(0,0,0,0.2); /* Sombra para darle profundidad */
-        }
-
-        figcaption {
-            margin-top: 10px; /* Espacio entre la imagen y el título de la figura */
-            font-style: italic;
-            color: #555;
-        }
-        .return-link {
-            display: inline-block; /* Permite que el padding y margin funcionen bien */
-            margin-top: 30px;
-            padding: 12px 25px;
-            background-color: #C79684; /* Un color verde para el botón */
-            color: white;
-            text-decoration: none; /* Quita el subrayado del enlace */
-            border-radius: 5px; /* Bordes ligeramente redondeados */
-            font-weight: bold;
-            transition: background-color 0.3s ease, transform 0.2s ease; /* Transición suave al pasar el mouse */
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Sombra para dar profundidad */
-        }
-        .return-link:hover {
-            background-color: #218838; /* Color más oscuro al pasar el mouse */
-            transform: translateY(-2px); /* Pequeño efecto de elevación */
-        }
-    </style>
+    <title>Celulares · Calidad de Vida</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="temas.css">
 </head>
-<body>
+<body class="cat-tecnologia">
+<div class="container">
 
-    <div class="contenedor-texto">
+    <a class="backlink" href="calidaddevida.html">‹ Calidad de vida</a>
+
+    <header class="tema-header">
+        <p class="cat-label">Tecnologías de información</p>
         <h1>Número de celulares por 100 habitantes</h1>
-        
-    <!--Este es un párrafo de texto de ejemplo que precede a la figura. 
-    Aquí podríamos describir el contenido de la imagen que se mostrará a continuación-->
-    
-    <h4> El uso masivo y creciente de celulares es una característica de este siglo XXI </h4> 
-    <h4> En la figura siguiente se representa para cada país y año el número de celulares cada 100 habitantes. </h4> 
-   
-    
-       </div>
-    
+    </header>
 
-    <figure class="figura-centrada">
-        <img src="PNG/celularesHT.png" alt="Imagen de ejemplo ">
-        <figcaption>o-o-o</figcaption>
+    <div class="lead">
+        <p>El uso masivo y creciente de celulares es una característica de este siglo XXI. En la figura siguiente se representa, para cada país y año, el número de celulares cada 100 habitantes.</p>
+    </div>
+
+    <div class="stat-callout">
+        <p>En 2013, Argentina y Uruguay llegaron a tener 160 celulares cada 100 habitantes.</p>
+    </div>
+
+    <figure class="figure-frame">
+        <img src="PNG/celularesHT.png" alt="Número de celulares cada 100 habitantes, por país y año">
+        <figcaption>Líneas de telefonía móvil cada 100 habitantes, por año y país (incluye promedio de los cinco países).</figcaption>
     </figure>
- <!--Este es un párrafo de texto que sigue a la figura. Poner aquí comentarios   -->
-   <br>
- <h4> Hasta el año 2014 (zona sombreada en verde) los 5 países tienen un número de celulares creciente. Al comienzo el crecimiento es más que lineal para luego enlentecerse y obtener un máximo luego de una saturación del mercado con número de celulares mayor a un celular por persona.</h4> <h4>  En el 2013 Argentina y Uruguay tienen aproximadamente 160 celulares cada 100 habitantes). </h4>
- <h4>Se incluye la curva de la media de los cinco países (en negro), que crece hasta un máximo en el 2014, para luego decrecer lentamente. Colombia es la excepción ya que aún sigue creciendo, mientras que Brasil reduce sensiblemente el número de celulares en los últimos años. </h4> 
+    <p class="rotate-hint">Girá el celular a modo horizontal, o tocá el gráfico para ampliarlo.</p>
 
-    
-   <br>
-    
- <!--Este es un párrafo de texto con la referencia a la fuente  -->
+    <div class="analysis">
+        <p>Hasta 2014 (zona sombreada en verde) los cinco países tienen un número de celulares creciente. Al comienzo el crecimiento es más que lineal, para luego enlentecerse y alcanzar un máximo tras la saturación del mercado, con más de un celular por persona.</p>
+        <p>Se incluye la curva del promedio de los cinco países (en negro), que crece hasta un máximo en 2014 y luego decrece lentamente. Colombia es la excepción, ya que aún sigue creciendo, mientras que Brasil reduce sensiblemente el número de celulares en los últimos años.</p>
+    </div>
 
+    <p class="source">Fuente: International Telecommunication Union (ITU), vía World Bank (2025) — procesado por Our World in Data.</p>
 
-</body>
-<div class="footer"> <I> Fuente: International Telecommunication Union (ITU), via World Bank (2025) – processed by Our World in Data <I/> 
+    <a href="calidaddevida.html" class="backlink backlink-bottom">‹ Volver a la página Calidad de Vida</a>
 </div>
-
-        <a href="calidaddevida.html" class="return-link">Volver a la página Calidad de Vida</a>
+    <script src="temas.js"></script>
+</body>
 </html>

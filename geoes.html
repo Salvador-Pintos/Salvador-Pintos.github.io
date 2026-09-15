@@ -1,84 +1,58 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml">
-  <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <link rel="StyleSheet" href="main.css" type="text/css"
-      media="screen">
-    <title>Salvador Pintos - Temas de Geoestad&amp;iicute;stica</title>
-  </head>
-  <body>
-    <div id="tope">
-      <h1>Salvador Pintos - Temas de Geoestadística <span class="link">[<a
-            href="index.html">PRINCIPAL</a>]</span></h1>
-    </div>
-    <div id="navPanel">
-      <p><strong><a name="Sb">Temas</a></strong></p>
-      - <a href="#Kr">Kriging</a><br>
-      - <a href="#Vm">El variograma Matern</a><br>
-      <!-- - <a href="#p2008">2008</a><br />
-        - <a href="#p2006">2006</a><br />
-      	- <a href="#p2003">2003</a><br />-->
-    </div>
-    <div id="contents">
-      <h3 style="color: blue;"><a href="pdf/kriging.pdf" name="Kr"><strong>Predicción
-geoestadistica:
-            Kriging Simple, Ordinario y con Tendencia</strong></a></h3>
-      <h4> Resumen</h4>
-      <p align="justify"><font size="+1">Este reporte contiene una
-          formulación alternativa basada en vectores aleatorios de los
-          resultados fundamentales de predicción geoestadística. Para
-          evitar los complejos sistemas lineales y el exceso de
-          sumatorias que les están asociados -tal como aparecen en los
-          textos habituales- se recurre al poder de síntesis del Álgebra
-          Lineal. Si bien su aplicación directa es en ciencias de la
-          tierra, los resultados de Kriging se presentan para cualquier
-          dimensión finita, permitiendo su uso en problemas de
-          aproximación y optimización en cualquier dimensión. El <b>capítulo
-            1</b> es una introducción a procesos estocásticos y a los
-          conceptos de continuidad espacial y estacionaridad. El <b>capítulo
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salvador Pintos - Temas de Geoestadística</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+<div class="container" id="top">
 
-            2</b> contiene los resultados fundamentales de <b>Kriging
-            Simple</b>. El 3, <b>Kriging Ordinario</b>; el 4, <b>Kriging
-            con Tendencia</b>. En el apéndice se incluye un resumen de
-          Álgebra Lineal y vectores aleatorios, con los instrumentos
-          necesarios para derivar los resultados fundamentales de
-          Kriging. Pensando en aquel lector a quien las demostraciones
-          le provocan pánico, éstas aparecen deliberadamente entre
-          símbolos destacados para que, en una primera lectura, pueda
-          conocer los resultados y sus consecuencias sin necesidad de
-          atascarse en el cómo.</font></p>
-      <p><big><br>
-          Contenido:</big></p>
-      <p><big><a href="pdf/CAP1_kriging.pdf">I.- Procesos estocásticos
-            en ciencias de la tierra</a></big></p>
-      <p><big><a href="pdf/CAP2_kriging.pdf">II.- Kriging Simple</a></big></p>
-      <p><big><a href="pdf/CAP3_kriging.pdf">III.- Kriging Ordinario</a></big></p>
-      <p><big><a href="pdf/CAP4_kriging.pdf">IV.- Kriging con Tendencia</a></big></p>
-      <p><big><a href="pdf/APEND_kriging.pdf">V.- Apéndice</a></big></p>
-      <p></p>
-      <font size="+1"><b><a href="pdf/kriging.pdf">Reporte completo.pdf</a></b><b>
-        </b><b><br>
-        </b><b> </b></font><br>
-      <a href="#Sb" style="float:right">Subir</a><br>
-      <hr>
-      <h3 style="color:blue"><a href="pdf/maternvario.pdf" name="Vm"><strong>El
-            Variograma Matern</strong></a></h3>
-      <h4> Resumen</h4>
-      <p align="justify">Este reporte define el variograma Matern y
-        presenta sus ventajas respecto de los variogramas
-        bi-paramétricos habituales. El variograma Matern -como depende
-        de 3 parámetros- es más flexible, y con frecuencia se evita el
-        anidado de variogramas. Se incluye una metodología para la
-        estimación preliminar de sus parámetros. Por ultimo, se presenta
-        un ejemplo donde se compara con el variograma exponencial.</p>
-      <div align="justify"><a href="pdf/maternvario.pdf"><i>Variograma
-            Matern.pdf</i></a><br>
-        <a href="#Sb" style="float:right">Subir</a><br>
-      </div>
-      
-    <div id="foot"><br>
-    <span class="link">[<a
-            href="index.html">PRINCIPAL</a>]</span>
+    <a class="backlink" href="tema_Est.html">‹ Temas de geoestadística</a>
+
+    <header class="page-header">
+        <h1>Geoestadística</h1>
+    </header>
+
+    <div class="content">
+
+        <h2 id="Kr">Predicción geoestadística: Kriging Simple, Ordinario y con Tendencia</h2>
+
+        <div class="note-box">
+            <p>Este reporte contiene una formulación alternativa, basada en vectores aleatorios, de los resultados fundamentales de predicción geoestadística. Para evitar los complejos sistemas lineales y el exceso de sumatorias asociados —tal como aparecen en los textos habituales— se recurre al poder de síntesis del álgebra lineal. Si bien su aplicación directa es en ciencias de la tierra, los resultados de Kriging se presentan para cualquier dimensión finita, permitiendo su uso en problemas de aproximación y optimización.</p>
+            <p style="margin-top:.8em;">El capítulo 1 introduce los procesos estocásticos y los conceptos de continuidad espacial y estacionaridad. El capítulo 2 contiene los resultados fundamentales de Kriging Simple; el 3, Kriging Ordinario; el 4, Kriging con Tendencia. El apéndice resume el álgebra lineal y los vectores aleatorios necesarios para derivar estos resultados. Pensando en el lector a quien las demostraciones le provocan pánico, estas aparecen deliberadamente destacadas, de modo que en una primera lectura puedan conocerse los resultados y sus consecuencias sin necesidad de detenerse en el cómo.</p>
+        </div>
+
+        <p><strong>Contenido:</strong></p>
+        <ul>
+            <li><a href="pdf/CAP1_kriging.pdf">I. Procesos estocásticos en ciencias de la tierra</a></li>
+            <li><a href="pdf/CAP2_kriging.pdf">II. Kriging Simple</a></li>
+            <li><a href="pdf/CAP3_kriging.pdf">III. Kriging Ordinario</a></li>
+            <li><a href="pdf/CAP4_kriging.pdf">IV. Kriging con Tendencia</a></li>
+            <li><a href="pdf/APEND_kriging.pdf">V. Apéndice</a></li>
+        </ul>
+        <p><a class="doc-title" href="pdf/kriging.pdf">Reporte completo (PDF)</a></p>
+
+        <p style="text-align:right;"><a class="backlink" href="#top">Subir ↑</a></p>
+        <hr style="border:none; border-top:1px solid var(--line); margin: 24px 0;">
+
+        <h2 id="Vm">El variograma Matérn</h2>
+
+        <div class="note-box">
+            <p>Este reporte define el variograma Matérn y presenta sus ventajas respecto de los variogramas biparamétricos habituales. El variograma Matérn —al depender de tres parámetros— es más flexible, y con frecuencia evita el anidado de variogramas. Se incluye una metodología para la estimación preliminar de sus parámetros y, por último, un ejemplo donde se lo compara con el variograma exponencial.</p>
+        </div>
+
+        <p><a class="doc-title" href="pdf/maternvario.pdf">Variograma Matérn (PDF)</a></p>
+
+        <p style="text-align:right;"><a class="backlink" href="#top">Subir ↑</a></p>
     </div>
-  </body>
+
+    <a href="tema_Est.html" class="backlink backlink-bottom">‹ Volver a Temas de geoestadística</a>
+
+</div>
+</body>
 </html>

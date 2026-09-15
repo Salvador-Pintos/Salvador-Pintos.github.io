@@ -1,214 +1,99 @@
 <!DOCTYPE html>
-   <!-- DOCUMENTO BASE TOMADO DE GEMINI 
-   SE LE PUSO ALGUN CONTENIDO PERO PUEDE SER MODIFICADO PARA AGREGAR NUEVOS ELEMENTOS#A52A2A.
-   Colores para el titulo Verde bosque #228B22     Marron A52A2A     Magenta oscuro 8B008B gris Antracita #2F4F4F-->   
-   <!-- ESTE ARCHIVO CORRESPONDE A URUGUAY CALIDAD DE VIDA DONDE SE LE AGREGAN ESTILOS PARA APRENDER HTML5
-   TIENE UN BODY COMPUESTO DE UN RESUMEN INICIAL, UN AUTOR, UNA INTRDUCCION ,UN MAIN-NAVEGATION Y UNA CONCLUSION
-   VOY A HACER UNO PARA LA PAGINA PRINCIPAL DE MI PAGINA WEB QUE TAMBIEN INCLUYA RECUADROS COMO APARECEN EN LA PARTE CONCLUSION
-   -->
 <html lang="es">
-    <!-- INICIO: Cabecera de la web head que incluye estilos de todo lo que sigue -->
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Uruguay calidad de vida</title>
-  <!-- estilo del cuerpo del documento    -->
-    <style> 
-        body {
-            font-family: Arial, sans-serif;
-            margin: 20px;
-            line-height: 1.7;
-            color: #333;
-        }
-   /* estilo del encabezado   */ 
-        header {
-            text-align: center;
-            padding: 20px 0;
-            border-bottom: 2px solid #eee;
-        }
-        /* colores de los encabezados  */
-        h1 {
-            color: #228B22;
-        }
-         h2 {
-            color: #D35E0E;
-        }
-        h3 {
-            color: #228822;
-        }
-    /* estilo para el texto y anclaje del cautor   */
-        .author {
-            font-style: italic;
-            color: #666;
-            margin-bottom: 20px;
-        }
-        .author a { /* Estilo para el enlace del autor */
-            color: #007bff; /* Color azul para el enlace */
-            text-decoration: none; /* Quita el subrayado predeterminado de los enlaces*/
-            font-weight: bold;
-        }
-        .author a:hover { /* Estilo al pasar el ratón por encima */
-            text-decoration: underline; /* Subraya al pasar el ratón */
-        }
-        /* estilo de la introduccion del documento   */
-        .introduction {
-            margin-bottom: 30px;
-            text-align: justify;
-            color: #228B22;;
-        }
-       /* estilo de la parte principal  main-navegation   */
-        .main-navigation {
-            background-color: #f4f4f4;
-            padding: 20px;
-            border-radius: 8px;
-        }
-        .main-navigation h2 {
-            color: #D35E0E;
-            margin-top: 0;
-        }
-          .main-navigation h3 {
-            color: #2F4F4F;
-            margin-top: 0;
-        }
-        .main-navigation ul {
-            list-style: none;
-            padding: 0;
-        }
-        .main-navigation li {
-            margin-bottom: 10px;
-        }
-        .main-navigation a {
-            text-decoration: none;
-            color: #007bff;
-            font-weight: bold;
-            display: block;
-            padding: 8px 0;
-            transition: color 0.3s ease;/* CSS se utiliza para crear una transición suave en el cambio de color de un elemento.*/
-        }
-        .main-navigation a:hover {
-            color: #0056b3;
-            text-decoration: underline;
-        }
-        /* estilo  del final documento  */
-        .conclusion {
-            margin: 10px;
-            text-align: justify;
-            color: #333;
-            font-weight: bold;
-            background-color: lightblue; 
-            border: 2px solid black;
-            padding: 10px;;
-        }
-        .main-navigation a:hover {
-            color: #0056b3;
-            text-decoration: underline;
-        }
-        .return-link {
-            display: inline-block; /* Permite que el padding y margin funcionen bien */
-            margin-top: 30px;
-            padding: 12px 25px;
-            background-color: #C79684; /* Un color verde para el botón */
-            color: white;
-            text-decoration: none; /* Quita el subrayado del enlace */
-            border-radius: 5px; /* Bordes ligeramente redondeados */
-            font-weight: bold;
-            transition: background-color 0.3s ease, transform 0.2s ease; /* Transición suave al pasar el mouse */
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Sombra para dar profundidad */
-        }
-        .return-link:hover {
-            background-color: #218838; /* Color más oscuro al pasar el mouse */
-            transform: translateY(-2px); /* Pequeño efecto de elevación */
-        }
-    </style>
+    <title>Uruguay y su entorno · Calidad de vida</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="temas.css">
 </head>
-    <!-- FIN DE LA CABECERA Y LOS ESTILOS -->
 <body>
-<!-- AQUI LA PARTE VISIBLE DEL DOCUMENTO -->
-    <!-- INICIO: Cabecera de la pagina en si, lo que se ve en la web titulos y anclaje al autor-->
-    <header>
-        <h1>URUGUAY Y SU ENTORNO EN EL SIGLO XXI:</h1>
-        <h1>Gráficos de indicadores de calidad de vida</h1>
-        <p class="author"> <a href="https://salvador-pintos.github.io" target="_blank">[Salvador Pintos]</a></p>
+
+    <header class="site-header">
+        <h1>Uruguay y su entorno en el siglo XXI</h1>
+        <p class="subtitle">Gráficos de indicadores de calidad de vida</p>
+        <p class="author"><a href="https://salvador-pintos.github.io" target="_blank">Salvador Pintos</a></p>
     </header>
 
-    <!-- TEXTO DE RESUMEN-->   
-     <section class="introduction">
-        <h2>RESUMEN</h2>
-        <h3><strong>Se presenta aquí un conjunto de gráficos asociados a algunas variables fundamentales para caracterizar
-           la calidad de vida de los países, con el propósito de comparar nuestro Uruguay (URY) con su entorno
-            sudamericano: Argentina (ARG), Brasil (BRA), Chile (CHL), en este inicio del siglo XXI.
-        Se incluye además Colombia (COL) por ser el segundo país de mayor población de Sudamérica. </strong></h3>
-         <h3>La data proviene de <b>Our World In Data (OWID)</b>, página de reconocido prestigio internacional que se autodescribe así: Our World in Data’s mission is to publish the <b>”research and data to make progress against the world’s largest problems”. Esta página cobró mucha importancia durante la pandemia.  OWID</b> procesa a su vez data de distintas fuentes. Aunque sería deseable que la data estuviera actualizada al 2024, aquí se respeta la información existente en OWID a la fecha. En la sección correspondiente a cada gráfico se detalla la fuente específica.</h3> 
-        
-           </section>
-         
-         <strong> Nota</strong>
-          <p>Los gráficos han sido creados para verse en orientación landscape  (PC, laptop, televisor) y pueden distorsionarse en un celular.</p> 
-       
-        
-  
-   <!-- Aqui el cuerpo principal de la pagina con los anclajes-->    
-    <section class="main-navigation">
-     <h4>A través de los enlaces (en azul) de las categorías se accede a los gráficos específicos que se modificarán en la medida que OWID actualice la data.</h4>
-        <h2>CATEGORIAS</h2>
-        <h3> POBACIÓN Y SALUD</h3>
-        <ul>
-            <li><a href="expectDeVida20.html">* &#160 Expectativa de vida</a></li>
-             <li><a href="mortalidadInfantil.html">*&#160 Mortalidad infantil</a></li>
-              <li><a href="suicidios.html">* &#160Suicidios</a></li>
-        </ul>
-        <br>
-        <h3> ENERGÍA</h3>
-        <ul>
-            <li><a href="energiaConsumo.html">* &#160Consumo de energía</a></li>
-        </ul>
-         <br>
-         <h3> POBREZA Y ECONOMÍA</h3>
-        <ul>
-            <li><a href="gini.html">* &#160Coeficiente de Gini</a></li>
-             <li><a href="pobreza.html">* &#160Pobreza</a></li>
-              <li><a href="PBI_per_capita.html">*&#160 Producto Interno Bruto per cápita</a></li>
-        </ul>
-         <br>
-          <h3> TECNOLOGÍAS DE INFORMACIÓN</h3>
-          <h4>En este siglo el acceso a Internet y el uso de celulares forma parte de la calidad de vida y así es percibido por la población.</h4>
-        <ul>
-            <li><a href="usuaInternet.html">* &#160Usuarios de Internet</a></li>
-             <li><a href="suscInternet.html">* &#160Suscripciones a un servicio fijo de internet</a></li>
-              <li><a href="celulares.html">*&#160 Celulares</a></li>
-        </ul>
-           <br>
-          <h3> EDUCACIÓN</h3>
-           <h4> El primer gráfico apunta al tiempo medio de escolaridad formal. Los dos siguientes a la  calidad de la educación.  </h4>
-          
-        <ul>
-            <li><a href="escolaridad.html">*&#160 Promedio de años de educación</a></li>
+    <div class="container">
+
+        <section class="intro">
+            <h2>Resumen</h2>
+            <p>Este es un conjunto de gráficos sobre variables fundamentales para caracterizar la calidad de vida de los países, con el propósito de comparar a Uruguay (URY) con su entorno sudamericano: Argentina (ARG), Brasil (BRA) y Chile (CHL), en este inicio del siglo XXI. Se incluye además a Colombia (COL) por ser el segundo país más poblado de Sudamérica.</p>
+            <p>Los datos provienen de <strong>Our World in Data (OWID)</strong>, cuya misión es publicar investigación y datos para avanzar contra los mayores problemas del mundo, y que cobró gran relevancia durante la pandemia. OWID procesa a su vez datos de distintas fuentes originales; aunque sería deseable contar con información actualizada a 2024, aquí se respeta la más reciente disponible en OWID. La fuente específica de cada gráfico se detalla al pie de su página.</p>
+        </section>
+
+        <div class="nota">
+            <strong>Nota:</strong> los gráficos fueron pensados para verse en formato apaisado (PC, laptop, televisor) y pueden distorsionarse en un celular.
+        </div>
+
+        <p class="cat-intro" style="margin-bottom:28px;">A través de los enlaces se accede a cada gráfico específico, que se irá actualizando en la medida en que OWID renueve los datos.</p>
+
+        <section class="toc-section" style="--cat-color:#2F6F4E;">
+            <h3>Población y salud</h3>
+            <ul class="toc-list">
+                <li><a href="expectDeVida20.html">Expectativa de vida</a></li>
+                <li><a href="mortalidadInfantil.html">Mortalidad infantil</a></li>
+                <li><a href="suicidios.html">Suicidios</a></li>
             </ul>
-            <h3> La Organización para la Cooperación y el Desarrollo Económicos (OCDE) es responsable de coordinar el Programa para la Evaluación Internacional de Estudiantes (PISA), la evaluación internacional más conocida de la calidad del aprendizaje. Estas pruebas, dirigidas a estudiantes de 15 años, se realizan cada tres años y se focalizan en comprensión lectora, matemática y ciencia.</h3> 
-            <h4>En el 2022 se realizaron sobre una muestra de 690000 estudiantes representativa de alrededor de 32 millones de jóvenes de las escuelas de 79 países participantes.  El resultado de cada país depende de los resultados de los demás países participantes. Por ejemplo, si la calidad de la educación de un país es estable pero la de los restantes países avanza, el resultado de su prueba PISA empeora.</h4>
-            <h4> Aquí se presentan resultados en comprensión lectora y matemática.</h4> 
-             <ul>
-             <li><a href="PisaLectora.html">* &#160Prueba PISA: comprensión lectora</a></li>
-              <li><a href="PisaMate.html">* &#160Prueba PISA: comprensión matemática</a></li>
-        </ul>
-          <br>
-        <h3> ÍNDICE DE DESARROLLO HUMANO </h3>
-         <ul>
-            <li><a href="IDH.html">* &#160Índice de desarrollo humano </a></li>
-        </ul>
-         <br>
-    </section>
-       <!-- TEXTO final que podria tener u  anclaje a unas conclusiones-->    
-     <section class="conclusion">
-        <h3><span style="color: #333;">BREVE COMENTARIO FINAL</span></h3>
-       <h4>Aunque los gráficos sean por si mismos  suficientemente elocuentes:
-Uruguay en estas dos décadas presenta avances significativos en calidad de vida en casi la
-totalidad de las variables aquí estudiadas y sus resultados son, junto a Chile, los mejores entre
-los países considerados. La elevada tasa de suicidios es un semáforo en rojo en ese panorama.</h4>
- </section>
- <a href="index.html" class="return-link">Volver a la página principal</a>
- <footer>
-  <p> Última actualización: <b>julio/2025<b/></p>  
- </footer>
+        </section>
+
+        <section class="toc-section" style="--cat-color:#0E7C86;">
+            <h3>Energía</h3>
+            <ul class="toc-list">
+                <li><a href="energiaConsumo.html">Consumo de energía</a></li>
+            </ul>
+        </section>
+
+        <section class="toc-section" style="--cat-color:#B7791F;">
+            <h3>Pobreza y economía</h3>
+            <ul class="toc-list">
+                <li><a href="gini.html">Coeficiente de Gini</a></li>
+                <li><a href="pobreza.html">Pobreza</a></li>
+                <li><a href="PBI_per_capita.html">Producto Interno Bruto per cápita</a></li>
+            </ul>
+        </section>
+
+        <section class="toc-section" style="--cat-color:#5B4B8A;">
+            <h3>Tecnologías de información</h3>
+            <p class="cat-intro">En este siglo el acceso a internet y el uso de celulares forman parte de la calidad de vida y así son percibidos por la población.</p>
+            <ul class="toc-list">
+                <li><a href="usuaInternet.html">Usuarios de internet</a></li>
+                <li><a href="suscInternet.html">Suscripciones a un servicio fijo de internet</a></li>
+                <li><a href="celulares.html">Celulares</a></li>
+            </ul>
+        </section>
+
+        <section class="toc-section" style="--cat-color:#2B6CB0;">
+            <h3>Educación</h3>
+            <p class="cat-intro">El primer gráfico corresponde al tiempo medio de escolaridad formal; los dos siguientes, a la calidad de la educación medida por las pruebas PISA de la OCDE. En 2022 estas pruebas —dirigidas a estudiantes de 15 años y aplicadas cada tres años— evaluaron una muestra de 690 000 alumnos, representativa de unos 32 millones de jóvenes en 79 países. El resultado de cada país es relativo al de los demás participantes: si un país se mantiene estable mientras el resto avanza, su resultado empeora en términos comparativos. Aquí se presentan los resultados en comprensión lectora y matemática.</p>
+            <ul class="toc-list">
+                <li><a href="escolaridad.html">Promedio de años de educación</a></li>
+                <li><a href="PisaLectora.html">Prueba PISA: comprensión lectora</a></li>
+                <li><a href="PisaMate.html">Prueba PISA: comprensión matemática</a></li>
+            </ul>
+        </section>
+
+        <section class="toc-section" style="--cat-color:#7A1F3D;">
+            <h3>Índice de Desarrollo Humano</h3>
+            <ul class="toc-list">
+                <li><a href="IDH.html">Índice de desarrollo humano</a></li>
+            </ul>
+        </section>
+
+        <section class="final-note">
+            <h3>Breve comentario final</h3>
+            <p>Aunque los gráficos sean por sí mismos suficientemente elocuentes: Uruguay presenta en estas dos décadas avances significativos en calidad de vida en casi la totalidad de las variables aquí estudiadas, y sus resultados son, junto con los de Chile, los mejores entre los países considerados. La elevada tasa de suicidios es un semáforo en rojo en ese panorama.</p>
+        </section>
+
+        <a href="index.html" class="backlink backlink-bottom">‹ Volver a la página principal</a>
+
+        <footer class="site-footer">
+            <p>Última actualización: julio de 2025</p>
+        </footer>
+
+    </div>
 </body>
 </html>

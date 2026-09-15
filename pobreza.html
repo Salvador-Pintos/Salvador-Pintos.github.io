@@ -3,86 +3,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pobreza</title>
-    <style>
-        /* Estilos CSS para centrar la figura */
-        body {
-            font-family: Arial, sans-serif;
-            margin: 20px;
-            text-align: center; /* Centra el texto del body */
-        }
-        h1 {
-            color: #228B22;
-        }
-        .contenedor-texto {
-            margin-bottom: 30px; /* Espacio entre el texto y la figura */
-        }
-
-        .figura-centrada {
-            display: block; /* Asegura que la figura se comporte como un bloque */
-            margin: 0 auto; /* Centra horizontalmente el bloque */
-            max-width: 60%; /* Define un ancho máximo para la figura */
-            height: auto; /* Mantiene la proporción de la imagen */
-            border: 1px solid #ccc; /* Un borde sutil para destacar la figura */
-            padding: 5px;
-            box-shadow: 2px 2px 5px rgba(0,0,0,0.2); /* Sombra para darle profundidad */
-        }
-
-        figcaption {
-            margin-top: 10px; /* Espacio entre la imagen y el título de la figura */
-            font-style: italic;
-            color: #555;
-        }
-        .return-link {
-            display: inline-block; /* Permite que el padding y margin funcionen bien */
-            margin-top: 30px;
-            padding: 12px 25px;
-            background-color: #C79684; /* Un color verde para el botón */
-            color: white;
-            text-decoration: none; /* Quita el subrayado del enlace */
-            border-radius: 5px; /* Bordes ligeramente redondeados */
-            font-weight: bold;
-            transition: background-color 0.3s ease, transform 0.2s ease; /* Transición suave al pasar el mouse */
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Sombra para dar profundidad */
-        }
-        .return-link:hover {
-            background-color: #218838; /* Color más oscuro al pasar el mouse */
-            transform: translateY(-2px); /* Pequeño efecto de elevación */
-        }
-    </style>
+    <title>Pobreza · Calidad de Vida</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="temas.css">
 </head>
-<body>
+<body class="cat-economia">
+<div class="container">
 
-    <div class="contenedor-texto">
-        <h1>Población por debajo de la Línea de Pobreza Extrema</h1>
-        
-    <!--Este es un párrafo de texto de ejemplo que precede a la figura. 
-    Aquí podríamos describir el contenido de la imagen que se mostrará a continuación-->
-    <h4>Con el propósito de comparar la pobreza entre diferentes países del mundo, el Banco Mundial ha utilizado las Paridades de Poder Adquisitivo (PPA) —tipos de cambio que representan diferencias de precios relativos entre países— para obtener la línea internacional de pobreza. Las PPA se emplean para convertir las líneas nacionales de pobreza, así como el valor de los ingresos y el consumo de los hogares —los pilares de la medición de la pobreza mundial— a una moneda común entre los países.</h4>
+    <a class="backlink" href="calidaddevida.html">‹ Calidad de vida</a>
 
- <h4>Hoy en día el Banco Mundial utiliza la línea internacional de pobreza de USD 2,15. Esto significa que todas las personas que vivan con menos de esta cantidad al día serán consideradas en <br>situación de pobreza extrema.</br> </h4> 
-  <h4>En la figura que sigue se representa, para cada año y país, el porcentaje de la población que vive por debajo de la línea de pobreza.</h4> 
-    
-       </div>
-    
+    <header class="tema-header">
+        <p class="cat-label">Pobreza y economía</p>
+        <h1>Población por debajo de la línea de pobreza extrema</h1>
+    </header>
 
-    <figure class="figura-centrada">
-        <img src="PNG/lineaPobrezaHT.png" alt="Imagen de ejemplo ">
-        <figcaption>o-o-o</figcaption>
+    <div class="lead">
+        <p>Con el propósito de comparar la pobreza entre países, el Banco Mundial utiliza las Paridades de Poder Adquisitivo (PPA) —tipos de cambio que representan diferencias de precios relativos— para obtener una línea internacional de pobreza. Las PPA convierten las líneas nacionales de pobreza, así como el ingreso y el consumo de los hogares, a una moneda común entre países.</p>
+        <p>Hoy el Banco Mundial utiliza la línea internacional de pobreza de USD 2,15: toda persona que viva con menos de esa cantidad al día se considera en situación de pobreza extrema.</p>
+        <p>En la figura siguiente se representa, para cada año y país, el porcentaje de la población que vive por debajo de esa línea.</p>
+    </div>
+
+    <div class="stat-callout">
+        <p>Uruguay mantiene desde 2011 una tasa de pobreza extrema inferior al 1%, la más baja entre los países comparados.</p>
+    </div>
+
+    <figure class="figure-frame">
+        <img src="PNG/lineaPobrezaHT.png" alt="Porcentaje de población bajo la línea de pobreza extrema, por país">
+        <figcaption>Población bajo la línea de pobreza extrema (USD 2,15/día), por año y país.</figcaption>
     </figure>
- <!--Este es un párrafo de texto que sigue a la figura. Poner aquí comentarios   -->
-   <br>
- <h4>Los países aquí considerados presentan en este siglo XXI un marcado descenso de la población que se encuentra por debajo de la línea internacional de pobreza. Aquí también se distinguen dos grupos: por una parte Colombia y Brasil con elevados niveles de pobreza (6% en el 2021) y por otra Argentina, Chile y Uruguay (menos del 1% desde el 2011 en adelante). Uruguay tiene uniformemente los mejores valores y siempre inferior al 1%. Aquí, nuevamente, las cifras de Argentina surgen de zonas urbanas</h4>
- 
-    
+    <p class="rotate-hint">Girá el celular a modo horizontal, o tocá el gráfico para ampliarlo.</p>
 
-    
- <!--Este es un párrafo de texto con la referencia a la fuente  -->
+    <div class="analysis">
+        <p>Los países aquí considerados presentan en este siglo un marcado descenso de la población por debajo de la línea internacional de pobreza. Se distinguen dos grupos: por un lado, Colombia y Brasil, con niveles de pobreza más altos (6% en 2021); por otro, Argentina, Chile y Uruguay, con menos del 1% desde 2011 en adelante. Uruguay tiene uniformemente los mejores valores, siempre por debajo del 1%. Aquí, nuevamente, las cifras de Argentina corresponden solo a zonas urbanas.</p>
+    </div>
 
+    <p class="source">Fuente: World Bank Poverty and Inequality Platform (2024) — con procesamiento mayor de Our World in Data.</p>
 
-</body>
-<div class="footer"> <I> Fuente: World Bank Poverty and Inequality Platform (2024) – with major processing by Our World in Data <I/> 
+    <a href="calidaddevida.html" class="backlink backlink-bottom">‹ Volver a la página Calidad de Vida</a>
 </div>
-
-        <a href="calidaddevida.html" class="return-link">Volver a la página Calidad de Vida</a>
+    <script src="temas.js"></script>
+</body>
 </html>

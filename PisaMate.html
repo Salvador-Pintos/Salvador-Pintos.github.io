@@ -3,89 +3,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pisa Matematica</title>
-    <style>
-        /* Estilos CSS para centrar la figura */
-        body {
-            font-family: Arial, sans-serif;
-            margin: 20px;
-            text-align: center; /* Centra el texto del body */
-        }
-        h1 {
-            color: #228B22;
-        }
-        .contenedor-texto {
-            margin-bottom: 30px; /* Espacio entre el texto y la figura */
-        }
-
-        .figura-centrada {
-            display: block; /* Asegura que la figura se comporte como un bloque */
-            margin: 0 auto; /* Centra horizontalmente el bloque */
-            max-width: 60%; /* Define un ancho máximo para la figura */
-            height: auto; /* Mantiene la proporción de la imagen */
-            border: 1px solid #ccc; /* Un borde sutil para destacar la figura */
-            padding: 5px;
-            box-shadow: 2px 2px 5px rgba(0,0,0,0.2); /* Sombra para darle profundidad */
-        }
-
-        figcaption {
-            margin-top: 10px; /* Espacio entre la imagen y el título de la figura */
-            font-style: italic;
-            color: #555;
-        }
-        .return-link {
-            display: inline-block; /* Permite que el padding y margin funcionen bien */
-            margin-top: 30px;
-            padding: 12px 25px;
-            background-color: #C79684; /* Un color verde para el botón */
-            color: white;
-            text-decoration: none; /* Quita el subrayado del enlace */
-            border-radius: 5px; /* Bordes ligeramente redondeados */
-            font-weight: bold;
-            transition: background-color 0.3s ease, transform 0.2s ease; /* Transición suave al pasar el mouse */
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Sombra para dar profundidad */
-        }
-        .return-link:hover {
-            background-color: #218838; /* Color más oscuro al pasar el mouse */
-            transform: translateY(-2px); /* Pequeño efecto de elevación */
-        }
-    </style>
+    <title>PISA comprensión matemática · Calidad de Vida</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="temas.css">
 </head>
-<body>
+<body class="cat-educacion">
+<div class="container">
 
-    <div class="contenedor-texto">
-        <h1> Prueba Pisa comprensión matemática</h1>
-        
-    
-    <h4>En la figura siguiente se representa para cada año y país el índice de comprensión matemática</h4> 
-    <h4>Los resultados de las pruebas PISA se estandarizan de modo que la media sea 500 y la desviación estándar sea 100. Como consecuencia el 68% de los resultados se encuentran comprendidos en el intervalo<b>  [400,600]</b>  y un valor de 400 es superado por el 84.1% de la población. </h4>
-    
-    
-    
+    <a class="backlink" href="calidaddevida.html">‹ Calidad de vida</a>
 
-       </div>
-    
+    <header class="tema-header">
+        <p class="cat-label">Educación</p>
+        <h1>Prueba PISA: comprensión matemática</h1>
+    </header>
 
-    <figure class="figura-centrada">
-        <img src="PNG/PISAMAT22HT.png" alt="Imagen de ejemplo ">
-        <figcaption>o-o-o</figcaption>
+    <div class="lead">
+        <p>En la figura siguiente se representa, para cada año y país, el índice de comprensión matemática.</p>
+        <p>Los resultados de las pruebas PISA se estandarizan de modo que la media sea 500 y la desviación estándar sea 100. Como consecuencia, el 68% de los resultados se ubican en el intervalo [400, 600], y un valor de 400 es superado por el 84,1% de la población evaluada.</p>
+    </div>
+
+    <div class="stat-callout">
+        <p>Los resultados de Argentina, Brasil y Colombia en matemática se ubican en el 16% inferior de todos los países evaluados por PISA.</p>
+    </div>
+
+    <figure class="figure-frame">
+        <img src="PNG/PISAMAT22HT.png" alt="Puntaje de comprensión matemática en pruebas PISA, por país y año">
+        <figcaption>Puntaje promedio en comprensión matemática, prueba PISA, por año y país.</figcaption>
     </figure>
- <!--Este es un párrafo de texto que sigue a la figura. Poner aquí comentarios   -->
-   <br>
-    <h4>Todos los valores están por debajo  de 500, que corresponde a la media  de todos los paises que realizaron esta prueba  </h4> 
-   <h4>  Se incluye, como valores de referencia, la línea negra, valor 432, superado por el 75% de los países, y la línea roja, valor 400, superado por el 84% de los países. Los resultados son peores a los de comprensión lectora ya que todos los valores son inferiores a 432 (línea negra). Los mejores resultados corresponden a Uruguay con todos sus valores en el intervalo [400, 432], seguido de Chile con 6 valores en ese intervalo.</h4>
-   <h4> Para Uruguay los resultados tienen el mismo nivel que los de comprensión lectora, son los restantes países los que tienen pruebas de nivel inferior a las de comprensión lectora. En las observaciones que pertenecen a Argentina, Brasil y Colombia el índice de comprensión matemática es inferior a 400, es decir se encuentran en el 16% inferior de la totalidad de los resultados de esta prueba. </h4>
-    <br>
-  
-    
-   <br>
-    
- <!--Este es un párrafo de texto con la referencia a la fuente  -->
+    <p class="rotate-hint">Girá el celular a modo horizontal, o tocá el gráfico para ampliarlo.</p>
 
+    <div class="analysis">
+        <p>Todos los valores están por debajo de 500, la media de todos los países que realizaron esta prueba. Se incluyen, como referencia, la línea negra (432, superada por el 75% de los países) y la línea roja (400, superada por el 84% de los países). Los resultados son peores que los de comprensión lectora, ya que todos los valores son inferiores a 432. Los mejores resultados corresponden a Uruguay, con todos sus valores en el intervalo [400, 432], seguido de Chile con 6 valores en ese mismo intervalo.</p>
+        <p>Para Uruguay, los resultados tienen el mismo nivel que los de comprensión lectora; son los demás países los que muestran pruebas de nivel inferior a las de lectura. En las observaciones de Argentina, Brasil y Colombia, el índice de comprensión matemática es inferior a 400, es decir, se ubican en el 16% inferior de la totalidad de los resultados de esta prueba.</p>
+    </div>
 
-</body>
-<div class="footer"> <I> Fuente: OCDE Vol I, Table I.B1.5.4<I/> 
+    <p class="source">Fuente: OCDE, Vol. I, Tabla I.B1.5.4.</p>
+
+    <a href="calidaddevida.html" class="backlink backlink-bottom">‹ Volver a la página Calidad de Vida</a>
 </div>
-
-        <a href="calidaddevida.html" class="return-link">Volver a la página Calidad de Vida</a>
+    <script src="temas.js"></script>
+</body>
 </html>
